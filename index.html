@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content=" initial-scale=1.0" />
+    <title>Twitter Clone</title>
+    <link rel="stylesheet" href="src/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=home"
+    />
+  </head>
+
+  <body class="bg-black font-serif text-white">
+    <div class="main flex">
+      <div
+        class="first w-[12.5%] md:w-[23%] h-[98vh] flex flex-col items-center mt-3.5 md:fixed"
+      >
+        <!-- logo -->
+        <div class="logo self-start px-7 md:px-[67px]">
+          <img src="icons/x.svg" alt="" />
+        </div>
+
+        <!-- sidebar Home,Profile etc... -->
+        <ul class="mt-7 flex flex-col gap-4 md:gap-[0.3px]">
+          <li
+            class="hover:cursor-pointer text-[20px] text-white hover:bg-[#191919] flex items-center gap-7 w-fit hover:rounded-2xl p-2 justify-center"
+          >
+            <img src="icons/home.svg" class="md:width w-[40px]" alt="" />
+            <div class="hidden md:block">Home</div>
+          </li>
+          <li
+            class="flex items-center text-[20px] text-white gap-7 w-fit hover:bg-[#191919] hover:rounded-2xl hover:cursor-pointer p-2"
+          >
+            <img src="icons/search.svg" class="md:width w-[40px]" alt="" />
+            <div class="hidden md:block">Explore</div>
+          </li>
+          <li
+            class="flex items-center text-[20px] text-white gap-7 w-fit hover:bg-[#191919] hover:rounded-2xl hover:cursor-pointer p-2"
+          >
+            <img
+              src="icons/notification.svg"
+              class="md:width w-[40px]"
+              alt=""
+            />
+            <div class="hidden md:block">Notification</div>
+          </li>
+
+          <li
+            class="flex items-center text-[20px] text-white gap-7 w-fit hover:bg-[#191919] hover:rounded-2xl hover:cursor-pointer p-2"
+          >
+            <img src="icons/message.svg" class="md:width w-[40px]" alt="" />
+            <div class="hidden md:block">Message</div>
+          </li>
+          <li
+            class="flex items-center text-[20px] text-white gap-7 w-fit hover:bg-[#191919] hover:rounded-2xl hover:cursor-pointer p-2"
+          >
+            <img src="icons/grok.svg" class="md:width w-[40px]" alt="" />
+            <div class="hidden md:block">Grok</div>
+          </li>
+
+          <li
+            class="flex items-center text-[20px] text-white gap-7 w-fit hover:bg-[#191919] hover:rounded-2xl hover:cursor-pointer p-2"
+          >
+            <img src="icons/communites.svg" class="md:width w-[40px]" alt="" />
+            <div class="hidden md:block">Communities</div>
+          </li>
+          <li
+            class="flex items-center text-[20px] text-white gap-7 w-fit hover:bg-[#191919] hover:rounded-2xl hover:cursor-pointer p-2"
+          >
+            <img src="icons/x.svg" alt="" />
+            <div class="hidden md:block">Premium</div>
+          </li>
+          <li
+            class="flex items-center text-[20px] text-white gap-7 w-fit hover:bg-[#191919] hover:rounded-2xl hover:cursor-pointer p-2"
+          >
+            <img src="icons/profile.svg" class="md:width w-[40px]" alt="" />
+            <div class="hidden md:block">Profile</div>
+          </li>
+          <li
+            class="flex items-center text-[20px] text-white gap-7 w-fit hover:bg-[#191919] hover:rounded-2xl hover:cursor-pointer p-2"
+          >
+            <img src="icons/more.svg" class="md:width w-[40px]" alt="" />
+            <div class="hidden md:block">More</div>
+          </li>
+        </ul>
+
+        <div class="button mt-[15px] md:ml-[35px]">
+          <button
+            class="bg-white font-bold w-[70px] md:w-[230px] h-[50px] rounded-4xl text-[20px] text-black"
+          >
+            Post
+          </button>
+        </div>
+
+        <div
+          class="profile_card md:ml-[50px] md:w-[250px] h-14 md:absolute md:bottom-4 flex items-center hover:bg-[#191919] p-[6px] rounded-3xl cursor-pointer"
+        >
+          <img
+            src="photos/KicchaSudeep.jpeg"
+            class="md:w-11 md:h-11 w-12 h-12 mt-[15px] rounded-[190px]"
+            alt=""
+          />
+          <div class="name_username ml-3 hidden md:block text-white">
+            <div class="name font-bold text-[12px]">Kichha Sudeepa</div>
+            <div class="username text-[13px] text-gray-500">@kichha_sudeep</div>
+          </div>
+
+          <img
+            src="photos/moree.svg"
+            class="ml-[45px] hidden md:block"
+            alt=""
+          />
+        </div>
+      </div>
+
+      <div
+        class="second border-x-[0.3px] border-gray-600 w-[90%] md:w-[45%] text-white md:ml-[330px]"
+      >
+        <div
+          class="nav w-[90%] md:w-[44.7%] h-[53px] fixed flex items-center gap-0.5 border-b-[0.3px] border-gray-600 z-1 bg-black"
+        >
+          <div
+            class="for_you w-[50%] flex justify-center text-white font-bold cursor-pointer"
+          >
+            For you
+          </div>
+          <div
+            class="Following w-[50%] flex justify-center font-bold text-gray-500   cursor-pointer"
+          >
+            Following
+          </div>
+
+          <div
+            class="underline bg-blue-500 w-22 h-1 rounded-3xl absolute bottom-0 left-[108px] transition duration-2000 ease-in-out"
+          ></div>
+        </div>
+
+        <div
+          class="profile border-b-[0.3px] border-gray-500 w-full h-[150px] mt-[52px] flex gap-2 p-[14px]"
+        >
+          <div class="img">
+            <img
+              src="photos/KicchaSudeep.jpeg"
+              class="w-11 rounded-3xl h-11"
+              alt=""
+            />
+          </div>
+          <div class="content mt-[5px] ml-[5px] w-[90%]">
+            <input
+              class="text-[20px]"
+              type="text"
+              placeholder="What's happening?"
+            />
+
+            <button
+              class="text-[#1c97e9] text-[13px] font-bold flex hover:bg-[#152027] rounded-3xl p-[1px] items-center gap-1 cursor-pointer mt-[8px]"
+            >
+              <img src="other/gobal.svg" alt="gobla" />Everyone can replay
+            </button>
+
+            <hr class="mt-[10px] text-gray-500" />
+
+            <div class="functions mt-[14px] flex justify-between">
+              <div class="features flex gap-4">
+                <img src="other/gallery.svg" alt="" />
+                <img src="other/gif.svg" alt="" />
+                <img
+                  src="other/otherglok.svg"
+                  md:width
+                  w-[40px]="22px"
+                  alt=""
+                />
+                <img src="other/menus.svg" alt="" />
+                <img src="other/smile.svg" alt="" />
+                <img src="other/location.svg" alt="" />
+              </div>
+              <button
+                class="bg-white text-black p-[2px] px-[13px] font-bold rounded-3xl"
+              >
+                Post
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main Content -->
+      </div>
+      <div
+        class="third hidden md:block w-[30%] md:flex flex-col items-center gap-[14px] relative pl-3"
+      >
+        <!-- Search bar -->
+        <div
+          class="search w-[400px] bg-black h-[54px] flex justify-center items-center fixed z-10"
+        >
+          <input class="text-white border-[0.3px] border-gray-500 rounded-3xl
+          w-[330px] h-[45px] flex items-center pl-8 pr-[10px] text-[15px]
+          font-bold mt-[5px] " type="text" name="search" id="search" "
+          placeholder="Search...">
+          <img
+            src="icons/search.svg"
+            class="absolute left-11 bottom-3.5 w-[20px]"
+            alt=""
+          />
+        </div>
+        <!-- subcribe for prium  -->
+        <div
+          class="subcribe w-[83%] h-[160px] border-[0.3px] border-gray-500 rounded-2xl relative mt-[60px]"
+        >
+          <div class="sub px-[15px] py-[20px]">
+            <div class="title font-extrabold text-[20px]">
+              Subscribe to Premium
+            </div>
+            <div class="description text-[13px] mt-[10px]">
+              Subscribe to unlock new features and if eligible, receive a share
+              of revenue.
+            </div>
+            <div class="button">
+              <button
+                class="w-[100px] h-[40px] bg-blue-500 font-bold rounded-3xl cursor-pointer absolute bottom-[12px]"
+              >
+                Subscribe
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="what_happening w-[83%] h-[400px] border-[0.3px] border-gray-500 rounded-2xl relative"
+        >
+          <div class="sub px-[15px] py-[20px]">
+            <div class="title font-extrabold text-[20px]">What's happening</div>
+            <div class="trending mt-1 w-full">
+              <div
+                class="trending1 flex items-center justify-between hover:bg-[#111111] hover:cursor-pointer py-2"
+              >
+                <div class="news flex flex-col">
+                  <div class="new text-[12px] text-gray-500 font-sans">
+                    Only on X · Trending
+                  </div>
+                  <div class="hashtag font-bold font-sans">#Uttarkashi</div>
+                  <div class="post text-[13px] text-gray-500 font-sans">
+                    12.7K posts
+                  </div>
+                </div>
+                <div class="three_dot">
+                  <img src="photos/moree.svg" alt="" />
+                </div>
+              </div>
+
+              <div
+                class="trending1 flex items-center justify-between hover:bg-[#111111] hover:cursor-pointer py-2"
+              >
+                <div class="news flex flex-col">
+                  <div class="new text-[12px] text-gray-500 font-sans">
+                    Trending in India
+                  </div>
+                  <div class="hashtag font-bold font-sans">#satyapalmalik</div>
+                  <div class="post text-[13px] text-gray-500 font-sans">
+                    13.6K posts
+                  </div>
+                </div>
+                <div class="three_dot">
+                  <img src="photos/moree.svg" alt="" />
+                </div>
+              </div>
+
+              <div
+                class="trending1 flex items-center justify-between hover:bg-[#111111] hover:cursor-pointer py-2"
+              >
+                <div class="news flex flex-col">
+                  <div class="new text-[12px] text-gray-500 font-sans">
+                    Trending in India
+                  </div>
+                  <div class="hashtag font-bold font-sans">DRDO</div>
+                  <div class="post text-[13px] text-gray-500 font-sans">
+                    2,271 posts
+                  </div>
+                </div>
+                <div class="three_dot">
+                  <img src="photos/moree.svg" alt="" />
+                </div>
+              </div>
+
+              <div
+                class="trending1 flex items-center justify-between hover:bg-[#111111] hover:cursor-pointer py-2"
+              >
+                <div class="news flex flex-col">
+                  <div class="new text-[12px] text-gray-500 font-sans">
+                    Trending in India
+                  </div>
+                  <div class="hashtag font-bold font-sans">SDRF</div>
+                  <div class="post text-[13px] text-gray-500 font-sans">
+                    1,024 posts
+                  </div>
+                </div>
+                <div class="three_dot">
+                  <img src="photos/moree.svg" alt="" />
+                </div>
+              </div>
+            </div>
+            <div class="showmore text-blue-500 h-[34px] hover:bg-[#191919]">
+              Show more
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="Who_to_follow w-[83%] h-auto border-[0.3px] border-gray-500 rounded-2xl relative"
+        >
+          <div class="sub px-[15px] py-[20px]">
+            <div class="font-extrabold text-[20px] font-sans">
+              Who to follow
+            </div>
+
+            <!-- cards -->
+            <div class="profile flex items-center justify-between mt-[18px]">
+              <div class="img_name flex gap-2">
+                <img
+                  src="photos/KicchaSudeep.jpeg"
+                  class="w-11 rounded-3xl h-11"
+                  alt=""
+                />
+                <div class="name text-[16px] font-bold">
+                  Kiccha Sudeepa
+                  <div class="user_name text-[12px] text-gray-500">@kichha</div>
+                </div>
+              </div>
+              <div class="more">
+                <img src="photos/moree.svg" alt="" />
+              </div>
+            </div>
+
+            <div class="profile flex items-center justify-between mt-[18px]">
+              <div class="img_name flex gap-2">
+                <img
+                  src="photos/YASH BOSS.jpeg"
+                  class="w-11 rounded-3xl h-11"
+                  alt=""
+                />
+                <div class="name text-[16px] font-bold">
+                  Rocking Star Yash
+                  <div class="user_name text-[12px] text-gray-500">@yash</div>
+                </div>
+              </div>
+              <div class="more">
+                <img src="photos/moree.svg" alt="" />
+              </div>
+            </div>
+
+            <div class="profile flex items-center justify-between mt-[18px]">
+              <div class="img_name flex gap-2">
+                <img
+                  src="photos/darshan.jpeg"
+                  class="w-11 rounded-3xl h-11"
+                  alt=""
+                />
+                <div class="name text-[16px] font-bold">
+                  Darshan Thuggudeep
+                  <div class="user_name text-[12px] text-gray-500">
+                    @darshanthuggudeep
+                  </div>
+                </div>
+              </div>
+              <div class="more">
+                <img src="photos/moree.svg" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
